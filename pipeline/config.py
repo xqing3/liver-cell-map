@@ -10,6 +10,9 @@ DATA_ROOT = os.environ.get("LCM_DATA_ROOT", os.path.join(_PROJECT, "data", "CSE6
 RAW = os.path.join(DATA_ROOT, "raw")
 PROCESSED = os.path.join(DATA_ROOT, "processed")
 EXPORT = os.path.join(DATA_ROOT, "export")
+# Merged map read by 04_check and 05_export: merged_all.h5ad = all three datasets (07_merge_all, Colab);
+# merged.h5ad = Xiong + Ramachandran only (03_merge_embed).
+MERGED = os.environ.get("LCM_MERGED", "merged_all.h5ad")
 
 # DEV_SUBSET: None = full run. An int = use only the first N samples of each dataset,
 # for a fast logic test (same idea as DEV_SUBSET in the Leone Lab DataProcessing.ipynb).

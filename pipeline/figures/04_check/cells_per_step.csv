@@ -1,3 +1,6 @@
-sample,loaded,after QC,after doublets,in merged map
-xiong,33168,32584,32536,32536
-ramachandran,62210,60879,60541,60541
+dataset,species,disease,healthy,total
+guilliams,human,10919,137839,148758
+guilliams,mouse,54924,64118,119042
+ramachandran,human,25694,34847,60541
+xiong,mouse,15027,17509,32536
+total,,106564,254313,360877

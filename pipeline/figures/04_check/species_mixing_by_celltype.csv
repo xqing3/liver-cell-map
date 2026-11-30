@@ -1,11 +1,11 @@
 cell_type,human,mouse,n_cells
-B/Plasma cell,0.94,1.0,6577
-Cholangiocyte,1.0,1.0,4268
-Dendritic cell,0.74,0.66,3485
-Endothelial,0.03,0.01,18476
-Granulocyte,0.02,,53
-Hepatocyte,1.0,1.0,727
-Kupffer/Macrophage,0.07,0.12,6782
-Monocyte,0.26,0.03,10658
-Stellate/Fibroblast,0.21,0.98,2692
-T/NK cell,0.27,0.24,39359
+B/Plasma cell,0.98,0.99,18046
+Cholangiocyte,0.97,1.0,6971
+Dendritic cell,0.29,0.33,18686
+Endothelial,0.01,0.0,64396
+Granulocyte,0.06,0.97,12484
+Hepatocyte,0.0,0.0,4458
+Kupffer/Macrophage,0.01,0.08,34683
+Monocyte,0.01,0.02,62949
+Stellate/Fibroblast,0.99,0.96,4342
+T/NK cell,0.32,0.73,133862

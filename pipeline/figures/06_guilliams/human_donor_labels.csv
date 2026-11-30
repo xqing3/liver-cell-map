@@ -1,0 +1,15 @@
+donor,condition,reason,steatosis_tableS6,fibrosis_tableS6,procedure,cells
+human_H02,unlabeled,steatosis unknown,unknown,unknown,Liver resection,12875
+human_H04,disease,up to 15% steatosis,Mild (10-15%); centrilobular; macrosteatosis,No,Laparoscopic cholecystectomy,2225
+human_H06,healthy,no steatosis,No,No,Open liver resection,41875
+human_H07,healthy,no steatosis,No,No,Liver resection with adhesiolysis,7173
+human_H10,healthy,no steatosis,No,No,Laparoscopic gastric bypass,2073
+human_H11,disease,up to 20% steatosis,Mild (20%),Clear pericellular fibrosis,Laparoscopic gastric bypass,955
+human_H13,healthy,up to 5% steatosis,5% steatosis,Clear pericellular fibrosis,Laparoscopic cholecystectomy,15518
+human_H14,unlabeled,only known to be > 5%,> 5% steatosis,Very mild pericellular fibrosis,Laparoscopic cholecystectomy,5977
+human_H16,healthy,up to 5% steatosis,< 5% steatosis,No,Liver resection with adhesiolysis,26997
+human_H18,healthy,no steatosis,No,Mild pericellular fibrosis,Laparoscopic liver resection + cholecystectomy,4784
+human_H21,disease,cirrhosis,<5% steatosis,Cirrhosis,Liver resection,7739
+human_H22,healthy,no steatosis,No,No,Laparoscopic liver resection,8781
+human_H23,healthy,no steatosis,No,5-10% fibrosis,Roux en-Y gastric bypass,14966
+human_H25,healthy,up to 10% steatosis,5-10% steatosis,Minimal pericellular fibrosis,Laparoscopic cholecystectomy,15672
