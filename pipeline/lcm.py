@@ -62,7 +62,15 @@ def remove_doublets(adata):
 
 
 def celltypist_labels(adata, model_name):
+
+    # Modified from Crystal's original implementation:
+    # Explicitly use the sklearn transformer to resolve the
+    # sparse matrix compatibility issue ('csr_array' has no
+    # attribute 'getnnz') encountered during Guilliams mouse annotation.
+    # The original number of neighbors (15) remains unchanged.
+    
     """Annotate on a log-normalized copy (CellTypist expects log1p to 1e4); returns obs columns."""
+
     import celltypist
     from celltypist import models
 
@@ -74,7 +82,11 @@ def celltypist_labels(adata, model_name):
     assert 9_000 < med < 11_000, f"X not log1p-normalized to 1e4 (median expm1 sum {med})"
     sc.pp.highly_variable_genes(a, n_top_genes=2000)
     sc.tl.pca(a, n_comps=30, mask_var="highly_variable")
-    sc.pp.neighbors(a, n_neighbors=15)
+
+    #change to the sc.pp.neighbors code below as requested by this code: labels = celltypist_labels(adata, MODEL_NAME) in 06 ipynb.
+
+    #sc.pp.neighbors(a, n_neighbors=15)
+    sc.pp.neighbors(a, n_neighbors=15, transformer="sklearn")
     pred = celltypist.annotate(a, model=model_name, majority_voting=True)
     out = pred.predicted_labels.rename(columns={"predicted_labels": "celltypist_label",
                                                 "majority_voting": "celltype_native", "over_clustering": "celltypist_cluster"})
